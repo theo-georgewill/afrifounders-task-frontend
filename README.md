@@ -1,19 +1,11 @@
-# TailAdmin React - Free React Tailwind Admin Dashboard Template
-
-#### Preview
-
-- [Demo](https://themewagon.github.io/TailAdmin/)
-
-#### Download
-
-- [Download from ThemeWagon](https://themewagon.com/themes/TailAdmin/)
+# Afrifounders-task-frontend 
 
 ## Getting Started
 
 1. Clone Repository
 
 ```
-git clone https://github.com/themewagon/TailAdmin.git
+git clone https://github.com/theo-georgewill/afrifounders-task-frontend.git
 ```
 
 2. Install Dependencies
@@ -34,14 +26,3 @@ pnpm dev
 bun dev
 ```
 
-## Author
-
-```
-Design and code is completely written by codescandy and development team.
-```
-
-## License
-
-- Design and Code is Copyright &copy; [TailAdmin](https://tailadmin.com)
-- Licensed cover under [MIT]
-- Distributed by [ThemeWagon](https://themewagon.com)

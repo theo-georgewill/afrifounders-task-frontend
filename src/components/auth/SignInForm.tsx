@@ -24,7 +24,7 @@ export default function SignInForm() {
 
     try {
       await login(email, password);
-      navigate("/"); // redirect to dashboard after login
+      navigate("/tasks"); // redirect to tasks after login
     } catch (err: any) {
       setError(err.response?.data?.message || "Login failed");
     } finally {
